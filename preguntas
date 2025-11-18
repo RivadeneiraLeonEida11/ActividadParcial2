@@ -1,0 +1,15 @@
+1. ¿Qué ventajas observas en la versión orientada a objetos?
+
+La principal ventaja es la modularidad y organización, ya que el código agrupa los datos de un producto (atributos) y las operaciones asociadas (métodos) en una única estructura, la clase Producto, aplicando el encapsulamiento para proteger la información; esto hace que la clase sea una unidad reutilizable y coherente.
+
+2. ¿Qué parte del código resultó más clara o fácil de mantener?
+
+La lógica específica del producto dentro de la clase Producto resultó más clara y fácil de mantener porque los métodos como calcularTotal() están definidos junto a los datos que manipulan; si la regla de cálculo cambiara, solo se modificaría ese método en el objeto Producto, sin afectar el flujo principal del programa en TiendaApp.
+
+3. ¿Cómo podrías extender el programa para manejar más productos?
+
+Extender el programa es sencillo en la versión POO al cambiar el contenedor de la clase TiendaApp, por ejemplo, sustituyendo el arreglo de tamaño fijo (Producto[]) por una estructura dinámica como un ArrayList<Producto>, lo que permite agregar un número ilimitado de productos sin necesidad de cambiar la lógica de cómo se interactúa con cada objeto individual.
+
+4. ¿Podrías agregar una clase Tienda que contenga los productos y calcule el total?
+
+Sí, sería una mejora de diseño agregar una clase Tienda que actúe como una clase contenedora; esta clase tendría una colección interna de objetos Producto y contendría métodos propios como calcularInventarioTotal() y agregarProducto(), simplificando aún más el rol de la clase TiendaApp a simplemente crear y usar el objeto Tienda.
